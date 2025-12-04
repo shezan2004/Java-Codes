@@ -1,0 +1,13 @@
+public class StoryBook extends Book{
+private int standard;
+public StoryBook(String isbn,String bookTitle,String authorName,double price,int availableQuantity,int standard){
+	super( isbn, bookTitle, authorName, price,availableQuantity);
+	this.standard=standard;
+}
+public void setStandard(int standard){
+	this.standard=standard;
+}
+public int getStandard(){
+	return standard;
+}
+}
